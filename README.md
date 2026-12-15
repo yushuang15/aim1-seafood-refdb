@@ -139,8 +139,8 @@ them, and the reverse is also true.
 
 ```bash
 # 1. Get the class repository and go to this project
-git clone https://github.com/LiLabAtVT/I2GDS2026.git
-cd I2GDS2026/FinalIndividualProject/Shuang_Yu/aim1-seafood-refdb
+git clone https://github.com/yushuang15/aim1-seafood-refdb.git
+cd aim1-seafood-refdb
 
 # 2. Render the module (runs in under a minute; no internet needed)
 module load R/4.5.2-gfbf-2025b      # on ARC only
@@ -267,7 +267,7 @@ haplotype is resolved by that marker.
 |---|---|---|
 | `there is no package called 'Biostrings'` (or another package), although you installed it | wrong R module: packages were installed under a different R version | `module load R/4.5.2-gfbf-2025b`, then reinstall the packages once (section 4) |
 | `quarto: command not found` | Quarto is not installed or not on your `PATH` (there is no Quarto module on Tinkercliffs) | use RStudio OnDemand, or install Quarto in your home directory (section 4) |
-| error reading `data/frozen/raw_12S.fasta` or `accessions.csv` | `data/frozen/` is missing (incomplete clone or ZIP, or render run from the wrong folder) | run from `I2GDS2026/FinalIndividualProject/Shuang_Yu/aim1-seafood-refdb`; check that `data/frozen/` has three files |
+| error reading `data/frozen/raw_12S.fasta` or `accessions.csv` | `data/frozen/` is missing (incomplete clone or ZIP, or render run from the wrong folder) | run from the `aim1-seafood-refdb` folder; check that `data/frozen/` has three files |
 | `all.equal()` is not `TRUE`, with small differences | different package versions (tested: R 4.5.2, Biostrings 2.78.0, dplyr 1.2.1, tidyr 1.3.2, readr 2.2.0, ggplot2 4.0.4, knitr 1.51, rmarkdown 2.30) | compare with the session info at the end of `example_output/my_report.html`; report the difference in your review |
 
 ## 10. Validation and verification of AI-generated code
